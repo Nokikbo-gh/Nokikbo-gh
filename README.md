@@ -1,6 +1,6 @@
 # hi, im nokikbo
 
-### A passionate developer from whales
+### A passionate developer from wales
 
 - im learning **C, SQL**
 
